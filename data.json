@@ -1,0 +1,38 @@
+[
+    {
+        "ma_ct": "cr7",
+        "ten_ct": "ronaldo",
+        "so_tran": 20,
+        "ban_thang": 15,
+        "kien_tao": 5,
+        "diem_thanh_tich": 35,
+        "danh_hieu": "bạc"
+    },
+    {
+        "ma_ct": "m10",
+        "ten_ct": "messi",
+        "so_tran": 22,
+        "ban_thang": 14,
+        "kien_tao": 15,
+        "diem_thanh_tich": 43,
+        "danh_hieu": "vàng"
+    },
+    {
+        "ma_ct": "n10",
+        "ten_ct": "neymar",
+        "so_tran": 15,
+        "ban_thang": 5,
+        "kien_tao": 8,
+        "diem_thanh_tich": 18,
+        "danh_hieu": "đồng"
+    },
+    {
+        "ma_ct": "k9",
+        "ten_ct": "benzema",
+        "so_tran": 25,
+        "ban_thang": 18,
+        "kien_tao": 6,
+        "diem_thanh_tich": 42,
+        "danh_hieu": "vàng"
+    }
+]
